@@ -1,0 +1,5 @@
+# Local archive of removed or replaced skills.
+.trash/
+
+# Built-in/shared skills synchronized automatically by the skills system.
+synced/
